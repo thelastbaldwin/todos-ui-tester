@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "test-app": {
+    "angular-todo": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -58,10 +58,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "test-app:build:production"
+              "buildTarget": "angular-todo:build:production"
             },
             "development": {
-              "buildTarget": "test-app:build:development"
+              "buildTarget": "angular-todo:build:development"
             }
           },
           "defaultConfiguration": "development"

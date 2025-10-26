@@ -13,7 +13,7 @@ In order for this to be valuable, each implementation should do the following
 
 - Fetch real data dynamically from a source such as https://jsonplaceholder.typicode.com/
 
-- Have unit tests. In the future, implementations should pass a small set of end-to-end tests, but I'm just one guy.
+- Have unit tests. In the future, implementations should pass a shared set of end-to-end tests, but I'm just one guy.
 
 ### Test Spec
 
