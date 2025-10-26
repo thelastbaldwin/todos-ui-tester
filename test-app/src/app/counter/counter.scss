@@ -1,0 +1,31 @@
+.counter {
+    margin-top: 16px;
+    color: var(--text-color-invert);
+    
+    &__title {
+        margin: 0 0 16px 16px;
+    }
+    
+    &__controls {
+        margin-left: 16px;
+        display: flex;
+        gap: 8px;
+        
+        button {
+            cursor: pointer;
+            border-radius: 4px;
+            padding: 4px 8px;
+            border: 1px solid var(--primary-color);
+            background-color: var(--background);
+            
+            &:hover {
+                background-color: var(--highlight);
+            }
+            
+            &:active {
+                background-color: var(--primary-color);
+                color: var(--text-color);
+            }
+        }
+    }
+}

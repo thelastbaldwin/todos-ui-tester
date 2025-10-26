@@ -1,0 +1,14 @@
+<li class="todo">
+    <label>
+        <input 
+            id={{todo().id}} 
+            type="checkbox"
+            class="sr-only"
+            [checked]="todo().completed"
+            (change)="this.handleClick(todo())"
+            data-test="todo_checkbox"
+        />
+        <span class="todo__check"></span>
+        <span data-test="todo_title">{{todo().title}}</span>
+    </label>
+</li>

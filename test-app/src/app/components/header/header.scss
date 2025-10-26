@@ -1,0 +1,30 @@
+.app-header {
+  display: flex;
+  padding: 0 16px;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-color);
+  background-color: var(--primary-color);
+
+  a {
+    color: var(--text-color);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--highlight);
+    }
+  }
+
+  h1 {
+    &:hover {
+      color: var(--highlight);
+    }
+  }
+
+  nav {
+      display: flex;
+      gap: 8px;
+
+      
+  }
+}

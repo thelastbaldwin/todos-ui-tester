@@ -1,0 +1,74 @@
+<html>
+<head>
+  <title>Home</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+    <main>
+      <header class="app-header">
+        <h1>Home</h1>
+        <nav>
+          <a href="/">
+            Todos
+          </a>
+            <a href="/counter">
+              Counter
+            </a>
+        </nav>
+      </header>
+      <section class="todos">
+        <header>
+          <h2 class="todos__title">Title</h2>
+          <nav class="todos__tabs">
+            <ul>
+              <li class="todos__tab todos__tab--active">
+                All
+              </li>
+              <li class="todos__tab">
+                Active
+              </li>
+              <li class="todos__tab">
+                Completed
+              </li>
+            </ul>
+          </nav>
+        </header>
+          <form class="todos__search">
+            <input placeholder="Search Todos" type="text" name="search">
+          </form>
+        <ul class="todos__list">
+          <li class="todo">
+            <form>
+              <label>
+                <input type="checkbox" class="sr-only" />
+                <span class="todo__check"></span>
+                <span>Groceries</span>
+              </label>
+            </form>
+          </li>
+          <li class="todo">
+            <form>
+              <label>
+                <input type="checkbox" checked class="sr-only" />
+                <span class="todo__check"></span>
+                <span>Dishes</span>
+              </label>
+            </form>
+          </li>
+        </ul>
+      </section>
+      <section class="counter">
+        <header>
+          <h2 class="counter__title">
+            Counter: 0
+          </h2>
+          <div class="counter__controls">
+            <button>&mdash;</button>
+            <button>0</button>
+            <button>+</button>
+          </div>
+        </header>
+      </section>
+    </main>
+</body>
+</html>

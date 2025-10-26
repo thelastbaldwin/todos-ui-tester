@@ -1,0 +1,33 @@
+<section class="todos">
+    <header>
+        <h2 class="todos__title">Title</h2>
+        <nav class="todos__tabs">
+        <ul>
+            @for (c of ['All', 'Active', 'Completed']; track $index) {
+                <li 
+                    [ngClass]="category() === c.toLowerCase() ? 'todos__tab--active': ''" 
+                    class="todos__tab" 
+                    (click)="handleCategorySelection(c.toLowerCase())"
+                    [attr.data-test]="`todos_category-${c.toLowerCase()}`"
+                >
+                    {{c}}
+                </li>
+            }
+        </ul>
+        </nav>
+    </header>
+    <form class="todos__search">
+        <input [(ngModel)]="searchTerm" placeholder="Search Todos" type="text" name="search" data-test="todos_search-input">
+    </form>
+
+    @if (todos().length) {
+        <ul class="todos__list">
+            @for (todo of todos() | filterTodos: {searchTerm: searchTerm(), category: category()} ; track $index) {
+                <app-todo [todo]="todo" (todoOut)="updateTodo($event)"></app-todo>
+            }
+        </ul>
+    } 
+    @else {
+        <p class="todos__none">No Todos</p>
+    }
+</section>

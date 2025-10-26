@@ -1,0 +1,12 @@
+<section class="counter">
+    <header>
+        <h2 class="counter__title">
+            Counter: {{ count() }}
+        </h2>
+        <div class="counter__controls">
+        <button (click)="setCount(count() - 1)" data-test="decrement-button">&mdash;</button>
+        <button (click)="setCount(0)" data-test="reset-button">0</button>
+        <button (click)="setCount(count() + 1)" data-test="increment-button">+</button>
+        </div>
+    </header>
+</section>

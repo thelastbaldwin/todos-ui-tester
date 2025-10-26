@@ -1,0 +1,32 @@
+.todo {
+  label {
+    padding: 8px 16px;
+    width: 100%;
+    display: inline-flex;
+    justify-content: start;
+    align-items: center;
+    gap: 8px;
+
+    &:hover, &:active {
+      background-color: var(--highlight);
+    }
+  }
+
+  &__check {
+    display: inline-block;
+    border-radius: 3px;
+    height: 16px;
+    width: 16px;
+    border: 1px solid var(--primary-color);
+  }
+
+  input[type="checkbox"]:checked  {
+    + .todo__check {
+        background-color: var(--primary-color);
+
+        + span {
+          text-decoration: line-through;
+        }
+    }
+  }
+}
